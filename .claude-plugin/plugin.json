@@ -1,7 +1,7 @@
 {
   "name": "ledg",
   "displayName": "Ledg",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Canadian bookkeeping with your AI agents: ask about your books, save receipts and prepare categories and bank statement lines for you to confirm in Stage, and, with the settings permission named on Ledg's consent screen, update your business settings.",
   "author": {
     "name": "Ledg",
