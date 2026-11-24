@@ -13,7 +13,7 @@ Use only the Ledg tools this workflow needs, and only for the receipts the owner
 
 ## 1. Pick the business
 
-Ask Ledg for the businesses under the owner's login. If there is more than one and the owner has not said which, ask. If the business is on the Free plan, stop and tell the owner that working with an AI agent needs the Solo plan in Ledg.
+Ask Ledg for the businesses under the owner's login. If there is more than one and the owner has not said which, ask.
 
 ## 2. Read each receipt
 

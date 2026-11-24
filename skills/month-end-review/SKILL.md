@@ -11,7 +11,7 @@ Use only the Ledg tools this review needs. Do not reach into other services or c
 
 ## 1. Pick the business and the period
 
-Ask Ledg for the businesses under the owner's login. If there is more than one and the owner has not said which, ask. If the business is on the Free plan, stop and tell the owner that working with an AI agent needs the Solo plan in Ledg.
+Ask Ledg for the businesses under the owner's login. If there is more than one and the owner has not said which, ask.
 
 Use the period the owner names. If they name none, use the most recent full calendar month and say so. The business details show how often it reports GST/HST and PST; if the period does not line up with a reporting period, mention it.
 

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ledg",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Canadian bookkeeping in ChatGPT and Codex: add bank statements and receipts for you to confirm in Ledg, and ask about sales, expenses, GST/HST and tax deadlines.",
   "author": {
     "name": "Ledg",
@@ -101,7 +101,7 @@
       },
       "publication": {
         "countries": ["CA"],
-        "release_notes": "Clearer listing: a subtitle that names Canadian bookkeeping and GST/HST, one plain line for each job, and starter prompts that add a statement or a receipt. The receipts skill now says a saved receipt is linked once the statement that shows it is added, and asks whether a card is the business's when the business has no accounts in Ledg yet. The month-end skill gives PST for each province on its own."
+        "release_notes": "Both skills now work in every Ledg business the owner connects. Before, they could stop and send the owner away for a business that Ledg already lets an AI agent work in."
       }
     }
   }

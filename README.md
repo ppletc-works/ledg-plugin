@@ -19,7 +19,7 @@ In Claude Code the skills run as `/ledg:record-receipts` and `/ledg:month-end-re
 
 ## What the connector can do
 
-Ledg's consent screen lists what the connection can read, add and change, and which of your businesses it works in, before you approve it. It works only in your businesses that are on Ledg's Solo plan.
+Ledg's consent screen lists what the connection can read, add and change, and which of your businesses it works in, before you approve it. It works on every Ledg plan, Free included.
 
 **Read your books.** Your businesses and their settings, including what Ledg still needs to know; accounts and balances; categories; sales, expenses, and GST/HST and PST collected; transactions by date, amount or supplier; entries waiting in Stage; purchases with no PST recorded; closed periods; upcoming tax deadlines; your revenue goal; notes on entries; receipts you saved or uploaded, including the picture; the text of bank statement PDFs you added in Ledg; minute book documents for corporations; and, for a business that is not incorporated, the T2125 details you keep in Ledg with an estimate of income tax and CPP, and a T2125 preview built from confirmed entries. A preview is not a filed return.
 
@@ -46,7 +46,7 @@ Entries it prepares wait in Stage. A saved receipt waits for its bank transactio
 
 ## Requirements
 
-- A Ledg account with a business on Ledg's Solo plan, which includes working with an AI agent. See [ledg.ca/pricing](https://ledg.ca/pricing).
+- A Ledg account. Working with an AI agent is included on every Ledg plan, Free included. See [ledg.ca/pricing](https://ledg.ca/pricing).
 - To add plugins from Claude's directory, a Claude Pro, Max, Team or Enterprise plan. On a Team or Enterprise plan, an Owner may need to add the Ledg connector for your organization first.
 - Optional: Google Drive connected in Ledg, to keep receipt originals and to read minute book documents.
 
