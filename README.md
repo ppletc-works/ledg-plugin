@@ -21,7 +21,7 @@ In Claude Code the skills run as `/ledg:record-receipts` and `/ledg:month-end-re
 
 Ledg's consent screen lists what the connection can read, add and change, and which of your businesses it works in, before you approve it. It works on every Ledg plan, Free included.
 
-**Read your books.** Your businesses and their settings, including what Ledg still needs to know; accounts and balances; categories; sales, expenses, and GST/HST and PST collected; transactions by date, amount or supplier; entries waiting in Stage; purchases with no PST recorded; closed periods; upcoming tax deadlines; your revenue goal; notes on entries; receipts you saved or uploaded, including the picture; the text of bank statement PDFs you added in Ledg; minute book documents for corporations; and, for a business that is not incorporated, the T2125 details you keep in Ledg with an estimate of income tax and CPP, and a T2125 preview built from confirmed entries. A preview is not a filed return.
+**Read your books.** Your businesses and their settings, including what Ledg still needs to know; accounts and balances; categories; sales, expenses, and GST/HST and PST collected; transactions by date, amount or supplier; entries waiting in Stage; purchases with no PST recorded; closed periods; upcoming tax deadlines; your revenue goal; notes on entries; receipts you saved or uploaded, including the picture; the text of bank statement PDFs you added in Ledg; minute book documents for corporations; your invoices, customers and items, with what each customer owes (never a customer's email or address); and, for a business that is not incorporated, the T2125 details you keep in Ledg with an estimate of income tax and CPP, and a T2125 preview built from confirmed entries. A preview is not a filed return.
 
 Figures such as the T2125 preview and the income tax estimate are worked out from your books by fixed rules; they are not tax advice, and you or your accountant decide what to claim.
 
@@ -37,12 +37,13 @@ Figures such as the T2125 preview and the income tax estimate are worked out fro
 - take back out a statement it added by mistake: its lines leave Stage, and Ledg keeps them so they can be put back
 - record that a statement prints a charge your bank no longer lists
 - leave a note on an entry, including a confirmed one; a note never changes the entry
+- start an invoice draft for a customer you already have, from their last invoice, your saved items at their prices, or the lines and prices you give; Ledg works out the tax, the draft waits in Invoices marked as started by Claude, and it changes only a draft an AI agent started that you have not changed in Ledg
 
 Entries it prepares wait in Stage. A saved receipt waits for its bank transaction and is linked to it when it arrives.
 
 **Change your business settings.** Ledg's consent screen lists this permission on its own line. With it, your AI agent can change your business settings (province, year end, start or incorporation date, business number, GST/HST and PST registration and filing frequency, payroll and dividends), the T2125 details you keep in Ledg for a business that is not incorporated (such as the industry code, kilometres, home office, other income, the CRA instalment reminders you received, and an instalment marked paid once you say you paid it), and your revenue goal. These changes apply at once, as if you made them in Ledg. Each change to your settings or T2125 details is listed in your Activity, and your goal shows on your Overview.
 
-**What it never does.** It never confirms an entry for you, and never changes or removes an entry you have confirmed. It never changes the date or total of a transaction that came from your bank or a statement. Before it takes back out a statement whose lines you worked on, you decide in your Inbox. It never moves money, and it does not file anything with the CRA or any other government.
+**What it never does.** It never confirms an entry for you, and never changes or removes an entry you have confirmed. It never changes the date or total of a transaction that came from your bank or a statement. Before it takes back out a statement whose lines you worked on, you decide in your Inbox. It never sends, issues or voids an invoice, adds a customer or links a payment; only you send an invoice from Ledg. It never moves money, and it does not file anything with the CRA or any other government.
 
 ## Requirements
 
